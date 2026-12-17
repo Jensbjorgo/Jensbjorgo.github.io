@@ -61,7 +61,7 @@
     'p.gh2': 'View on GitHub →',
     'p.beeware': 'Map-based web app where people warn each other about uncomfortable situations in the city. Reports are automatically linked to the nearest stop using Entur’s transit data (GTFS). Rate limiting, CSP, CSRF protection and automated tests.',
     'p.tutor': 'A teaching skill for Claude with simple explanations, illustrations, animations and quizzes, in Norwegian and English.',
-    'p.hint': 'Daily guessing quiz: five riddles with four hints each, and a new set every day. The fewer hints you need, the more points you get. Afterwards you see how everyone else did.',
+    'p.hint': 'Daily guessing quiz: five riddles with four hints each, and a new set every day. The fewer hints you need, the more points you get. Afterwards you see how everyone else did. There is also a multiplayer mode where one player gives hints and the rest guess.',
     'p.hintgo': 'Try HINT →',
     'p.cvname': 'Interactive CV',
     'p.cv': 'This website. A pixel character walks through my jobs and education as you scroll. The world is drawn as SVG in code and turned into pixel art on a canvas, at 60 frames per second.',
