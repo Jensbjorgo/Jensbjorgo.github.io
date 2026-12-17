@@ -14,14 +14,19 @@
 
 <nav class="chapters" aria-label="Kapitler">
   <button data-go="intro">Start</button>
-  <button data-go="bakery">Bakeri</button>
-  <button data-go="military">Forsvaret</button>
+  <button data-go="bakery" data-i18n="nav.bakery">Bakeri</button>
+  <button data-go="military" data-i18n="nav.military">Forsvaret</button>
   <button data-go="ila">Ila</button>
   <button data-go="dnv">DNV</button>
   <button data-go="vgs">VGS</button>
   <button data-go="ntnu">NTNU</button>
-  <button data-go="contact">Kontakt</button>
+  <button data-go="contact" data-i18n="nav.contact">Kontakt</button>
 </nav>
+
+<div class="lang-switch" role="group" aria-label="Språk / Language">
+  <button data-lang="no" aria-pressed="true">NO</button>
+  <button data-lang="en" aria-pressed="false">EN</button>
+</div>
 
 <div id="track">
   <div id="stage">
@@ -30,64 +35,64 @@
     <svg id="src" aria-hidden="true"></svg>
 
     <header class="hero" id="hero">
-      <p class="hero-kicker">Interaktiv CV</p>
-      <h1>Hei, jeg er Jens Aksel Bjørgo.<br><em>Bli med gjennom CV-en min.</em></h1>
-      <p class="hero-sub">Informatikkstudent ved NTNU, siste år. Jeg ser etter sommerjobb i 2027 innen utvikling eller sikkerhet.</p>
-      <span class="hero-pill"><span class="mouse"></span>Scroll for å gå gjennom CV-en</span>
-      <a class="skip" href="#contact">Hopp rett til kontakt →</a>
+      <p class="hero-kicker" data-i18n="hero.kicker">Interaktiv CV</p>
+      <h1 data-i18n="hero.title">Hei, jeg er Jens Aksel Bjørgo.<br><em>Bli med gjennom CV-en min.</em></h1>
+      <p class="hero-sub" data-i18n="hero.sub">Informatikkstudent ved NTNU, siste år. Jeg ser etter sommerjobb i 2027 innen utvikling eller sikkerhet.</p>
+      <span class="hero-pill" data-i18n="hero.pill"><span class="mouse"></span>Scroll for å gå gjennom CV-en</span>
+      <a class="skip" href="#contact" data-i18n="hero.skip">Hopp rett til kontakt →</a>
     </header>
 
     <div class="cards">
       <article class="card" data-scene="bakery">
-        <span class="tag">Jobb 01</span>
-        <h2>Servicemedarbeider</h2>
-        <p class="meta">WB Samson Rykkinn · 05.2022 – 08.2023</p>
-        <p>Åpnet og stengte butikken på egen hånd, med kasseoppgjør, kundeservice og daglig drift.</p>
+        <span class="tag" data-i18n="job1.tag">Jobb 01</span>
+        <h2 data-i18n="job1.title">Servicemedarbeider</h2>
+        <p class="meta" data-i18n="job1.meta">WB Samson Rykkinn · 05.2022 – 08.2023</p>
+        <p data-i18n="job1.text">Åpnet og stengte butikken på egen hånd, med kasseoppgjør, kundeservice og daglig drift.</p>
       </article>
       <article class="card" data-scene="military">
-        <span class="tag">Jobb 02</span>
-        <h2>Førstegangstjeneste</h2>
-        <p class="meta">Cyberforsvaret · 08.2023 – 07.2024</p>
-        <p>Vognfører, base- og sikkerhetstjenester. Vakthold og sikring av militære objekter etter faste sikkerhetsrutiner, ofte uten befal til stede. Ansvar for vaktstyrkens kjøretøy.</p>
+        <span class="tag" data-i18n="job2.tag">Jobb 02</span>
+        <h2 data-i18n="job2.title">Førstegangstjeneste</h2>
+        <p class="meta" data-i18n="job2.meta">Cyberforsvaret · 08.2023 – 07.2024</p>
+        <p data-i18n="job2.text">Vognfører, base- og sikkerhetstjenester. Vakthold og sikring av militære objekter etter faste sikkerhetsrutiner, ofte uten befal til stede. Ansvar for vaktstyrkens kjøretøy.</p>
       </article>
       <article class="card" data-scene="ila">
-        <span class="tag">Jobb 03</span>
-        <h2>Fengselsbetjent (sommervikar)</h2>
-        <p class="meta">Ila fengsel og forvaringsanstalt · Sommer 2025 og enkeltvakter 2026</p>
-        <p>12-timersvakter i en høysikkerhetsavdeling etter to ukers obligatorisk opplæring. Jobben krevde at jeg holdt hodet kaldt og kommuniserte tydelig, også når situasjonen var spent.</p>
+        <span class="tag" data-i18n="job3.tag">Jobb 03</span>
+        <h2 data-i18n="job3.title">Fengselsbetjent (sommervikar)</h2>
+        <p class="meta" data-i18n="job3.meta">Ila fengsel og forvaringsanstalt · Sommer 2025 og enkeltvakter 2026</p>
+        <p data-i18n="job3.text">12-timersvakter i en høysikkerhetsavdeling etter to ukers obligatorisk opplæring. Jobben krevde at jeg holdt hodet kaldt og kommuniserte tydelig, også når situasjonen var spent.</p>
       </article>
       <article class="card" data-scene="dnv">
-        <span class="tag">Jobb 04</span>
-        <h2>Sommeransatt i biolab</h2>
-        <p class="meta">IKM Rada AS, innleid til DNV · Høvik · 06.2026 – 08.2026</p>
-        <p>Opparbeidet og sorterte marine bunnprøver i DNVs akkrediterte biolaboratorium. Mye handlet om nøyaktighet, dokumentasjon og å følge kvalitetsrutiner til punkt og prikke.</p>
+        <span class="tag" data-i18n="job4.tag">Jobb 04</span>
+        <h2 data-i18n="job4.title">Sommeransatt i biolab</h2>
+        <p class="meta" data-i18n="job4.meta">IKM Rada AS, innleid til DNV · Høvik · 06.2026 – 08.2026</p>
+        <p data-i18n="job4.text">Opparbeidet og sorterte marine bunnprøver i DNVs akkrediterte biolaboratorium. Mye handlet om nøyaktighet, dokumentasjon og å følge kvalitetsrutiner til punkt og prikke.</p>
       </article>
       <article class="card" data-scene="edu">
-        <span class="tag">Del 2</span>
-        <h2>Utdanning</h2>
-        <p>Et hakk ned, og tilbake til der det startet: skolebenken.</p>
+        <span class="tag" data-i18n="edu.tag">Del 2</span>
+        <h2 data-i18n="edu.title">Utdanning</h2>
+        <p data-i18n="edu.text">Et hakk ned, og tilbake til der det startet: skolebenken.</p>
       </article>
       <article class="card" data-scene="vgs">
-        <span class="tag">Skole 01</span>
-        <h2>Sandvika videregående skole</h2>
-        <p class="meta">Studiespesialisering · 2020 – 2023</p>
-        <p>Matematikk R1 og R2 og informasjonsteknologi 1 og 2. Her skrev jeg mine første linjer med kode.</p>
+        <span class="tag" data-i18n="vgs.tag">Skole 01</span>
+        <h2 data-i18n="vgs.title">Sandvika videregående skole</h2>
+        <p class="meta" data-i18n="vgs.meta">Studiespesialisering · 2020 – 2023</p>
+        <p data-i18n="vgs.text">Matematikk R1 og R2 og informasjonsteknologi 1 og 2. Her skrev jeg mine første linjer med kode.</p>
       </article>
       <article class="card" data-scene="ntnu">
-        <span class="tag">Skole 02</span>
-        <h2>Bachelor i informatikk</h2>
+        <span class="tag" data-i18n="ntnu.tag">Skole 02</span>
+        <h2 data-i18n="ntnu.title">Bachelor i informatikk</h2>
         <p class="meta">NTNU Trondheim · 08.2024 – 06.2027</p>
-        <ul>
+        <ul data-i18n="ntnu.list">
           <li><b>Sikkerhet:</b> anvendt kryptografi, nettverkssikkerhet, sikkerhet og robusthet i IKT-systemer, etisk hacking og penetrasjonstesting.</li>
           <li><b>Annet:</b> programvareutvikling (scrum i team), databaser, operativsystemer, datadrevet programvare, KI og statistikk.</li>
           <li><b>Karakterer:</b> Webteknologi A, Datamaskinarkitektur A, OOP B, Programvareutvikling B, Databasesystemer B, Operativsystemer B.</li>
         </ul>
-        <p class="meta">Planlegger master fra høsten 2027.</p>
+        <p class="meta" data-i18n="ntnu.master">Planlegger master fra høsten 2027.</p>
       </article>
       <article class="card" data-scene="next">
-        <span class="tag">Neste stopp</span>
-        <h2>Sommerjobb 2027?</h2>
-        <p>Utvikling eller sikkerhet, gjerne et sted der jeg kan lære av folk med mer erfaring enn meg. Scroll videre for kontaktinfo.</p>
+        <span class="tag" data-i18n="next.tag">Neste stopp</span>
+        <h2 data-i18n="next.title">Sommerjobb 2027?</h2>
+        <p data-i18n="next.text">Utvikling eller sikkerhet, gjerne et sted der jeg kan lære av folk med mer erfaring enn meg. Scroll videre for kontaktinfo.</p>
       </article>
     </div>
   </div>
@@ -95,11 +100,11 @@
 
 <main id="contact" class="contact">
   <div class="contact-inner">
-    <p class="kicker">Kontakt</p>
-    <h2>La oss ta en prat.</h2>
+    <p class="kicker" data-i18n="c.kicker">Kontakt</p>
+    <h2 data-i18n="c.title">La oss ta en prat.</h2>
     <div class="links">
       <a class="link-card" href="mailto:bjorgojens@gmail.com">
-        <span class="lbl">E-post</span><span class="val">bjorgojens@gmail.com</span>
+        <span class="lbl" data-i18n="c.email">E-post</span><span class="val">bjorgojens@gmail.com</span>
       </a>
       <a class="link-card" href="https://www.linkedin.com/in/jens-aksel-bj%C3%B8rgo" target="_blank" rel="noopener">
         <span class="lbl">LinkedIn</span><span class="val">Jens Aksel Bjørgo</span>
@@ -109,44 +114,46 @@
       </a>
     </div>
 
-    <h3>Prosjekter</h3>
+    <h3 data-i18n="c.projects">Prosjekter</h3>
     <div class="projects">
       <a class="project" href="https://github.com/Jensbjorgo/BeeWare" target="_blank" rel="noopener">
-        <span class="p-head"><b>BeeWare</b><span class="p-year">2026 – nå</span></span>
+        <span class="p-head"><b>BeeWare</b><span class="p-year" data-i18n="p.now">2026 – nå</span></span>
         <span class="p-stack">Python · JavaScript · SQLite · Leaflet</span>
-        <span>Kartbasert webapp der folk varsler hverandre om ubehagelige situasjoner i byen. Observasjoner kobles automatisk til nærmeste holdeplass via Enturs rutedata (GTFS). Rate limiting, CSP, CSRF-beskyttelse og automatiske tester.</span>
-        <span class="p-go">Se på GitHub →</span>
+        <span data-i18n="p.beeware">Kartbasert webapp der folk varsler hverandre om ubehagelige situasjoner i byen. Observasjoner kobles automatisk til nærmeste holdeplass via Enturs rutedata (GTFS). Rate limiting, CSP, CSRF-beskyttelse og automatiske tester.</span>
+        <span class="p-go" data-i18n="p.gh">Se på GitHub →</span>
       </a>
       <a class="project" href="https://github.com/Jensbjorgo/tutor" target="_blank" rel="noopener">
         <span class="p-head"><b>tutor</b><span class="p-year">2026</span></span>
         <span class="p-stack">Claude-skill · Markdown</span>
-        <span>En lærer-skill for Claude med enkle forklaringer, illustrasjoner, animasjoner og quiz, på norsk og engelsk.</span>
-        <span class="p-go">Se på GitHub →</span>
+        <span data-i18n="p.tutor">En lærer-skill for Claude med enkle forklaringer, illustrasjoner, animasjoner og quiz, på norsk og engelsk.</span>
+        <span class="p-go" data-i18n="p.gh2">Se på GitHub →</span>
       </a>
       <a class="project" href="https://hint-kgmv.onrender.com" target="_blank" rel="noopener">
         <span class="p-head"><b>HINT</b><span class="p-year">2026</span></span>
         <span class="p-stack">JavaScript · HTML/CSS · Render</span>
-        <span>Daglig gjettequiz: fem gåter med fire hint hver, og en ny rekke hver dag. Jo færre hint du trenger, jo flere poeng får du. Etterpå ser du hvordan det gikk for alle andre.</span>
-        <span class="p-go">Prøv HINT →</span>
+        <span data-i18n="p.hint">Daglig gjettequiz: fem gåter med fire hint hver, og en ny rekke hver dag. Jo færre hint du trenger, jo flere poeng får du. Etterpå ser du hvordan det gikk for alle andre.</span>
+        <span class="p-go" data-i18n="p.hintgo">Prøv HINT →</span>
       </a>
-      <div class="project">
-        <span class="p-head"><b>Fra studiet</b><span class="p-year">2024 – nå</span></span>
-        <span class="p-stack">Python · NumPy · pandas · SQL</span>
-        <span>Datadrevet programvare (PCA på stort datasett), bildebehandling med Fourier-transformasjon og blob detection, TreningDB (ER-modell og SQL) og en oppskriftsapp i team.</span>
-      </div>
+      <a class="project" href="https://github.com/Jensbjorgo/Jensbjorgo.github.io" target="_blank" rel="noopener">
+        <span class="p-head"><b data-i18n="p.cvname">Interaktiv CV</b><span class="p-year">2026</span></span>
+        <span class="p-stack">JavaScript · Canvas · SVG</span>
+        <span data-i18n="p.cv">Denne nettsiden. En pikselfigur går gjennom jobbene og utdanningen min mens du scroller. Verdenen tegnes som SVG i kode og gjøres om til pikselkunst i et canvas, i 60 bilder i sekundet.</span>
+        <span class="p-go" data-i18n="p.cvgo">Se koden på GitHub →</span>
+      </a>
     </div>
 
-    <h3>Ferdigheter</h3>
+    <h3 data-i18n="c.skills">Ferdigheter</h3>
     <ul class="skills">
       <li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>C++</li><li>HTML/CSS</li>
       <li>Git/GitHub</li><li>Linux</li><li>Kali Linux</li><li>VirtualBox</li><li>SQLite</li>
     </ul>
-    <p class="lang">Norsk (morsmål) · Engelsk (flytende) · Spansk (skolenivå)</p>
+    <p class="lang" data-i18n="c.lang">Norsk (morsmål) · Engelsk (flytende) · Spansk (skolenivå)</p>
 
-    <a class="again" href="#top" id="again">↑ Gå turen på nytt</a>
+    <a class="again" href="#top" id="again" data-i18n="c.again">↑ Gå turen på nytt</a>
   </div>
 </main>
 
+<script src="i18n.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

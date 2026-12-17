@@ -79,6 +79,30 @@ body {
 .chapters button:hover { color: var(--ink); }
 .chapters button.on { color: #fff; background: var(--ink); }
 
+/* ---------- språkbryter (pikselstil) ---------- */
+.lang-switch {
+  position: fixed; z-index: 21;
+  top: 18px; right: 18px;
+  display: flex;
+  padding: 3px;
+  background: #fff;
+  /* "avrundede" pikselhjørner: kantlinje uten hjørner + hard skygge */
+  box-shadow:
+    0 -3px 0 var(--ink), 0 3px 0 var(--ink), -3px 0 0 var(--ink), 3px 0 0 var(--ink),
+    3px 6px 0 rgba(29, 27, 46, .35), 6px 3px 0 rgba(29, 27, 46, .35);
+}
+.lang-switch button {
+  font: 600 15px/1 var(--pixel);
+  letter-spacing: .06em;
+  color: var(--ink);
+  background: none; border: 0;
+  padding: 7px 9px 6px;
+  cursor: pointer;
+}
+.lang-switch button:hover { background: #ffe7c2; }
+.lang-switch button[aria-pressed="true"] { color: #fff; background: var(--accent); }
+.lang-switch button:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
 /* ---------- intro ---------- */
 .hero {
   position: absolute; z-index: 5;
@@ -245,6 +269,7 @@ a.link-card:hover, a.project:hover { transform: translateY(-3px); border-color: 
 .again { display: inline-block; margin-top: 54px; font-weight: 600; color: var(--c-accent); }
 
 @media (max-width: 700px) {
+  .lang-switch { top: auto; bottom: 18px; right: 18px; }
   .chapters { top: 8px; }
   .chapters button { padding: 8px 10px; font-size: 13px; }
   .hero { top: 62px; }

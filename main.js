@@ -814,9 +814,31 @@
   const cards = [...document.querySelectorAll('.card')];
   const navBtns = [...document.querySelectorAll('.chapters button')];
 
-  const CODE = ['# IT2: mitt spill', 'import pygame', 'for fiende in fiender:', '  fiende.flytt()'];
+  const CODE_NO = ['# IT2: mitt spill', 'import pygame', 'for fiende in fiender:', '  fiende.flytt()'];
+  const CODE_EN = ['# IT2: my game', 'import pygame', 'for enemy in enemies:', '  enemy.move()'];
+  let CODE = CODE_NO;
   const FORM = ['R1:  f(x) = x² − 4x + 3', "f′(x) = 2x − 4 = 0 ⇒ x = 2", 'R2:  ∫ sin x dx = −cos x + C', 'lim (1 + 1/n)ⁿ = e'];
-  const CODE_LEN = CODE.reduce((a, s) => a + s.length, 0);
+  let CODE_LEN = 0;
+
+  /* engelsk tekst på skilt og tavler (navn som DNV, NTNU og Cyberforsvaret står som de er) */
+  const LABEL_EN = {
+    'Arbeid →': 'Work →', 'Utdanning ↘': 'Education ↘', 'bakeri · kafé · Rykkinn': 'bakery · café · Rykkinn',
+    'ILA FENGSEL': 'ILA PRISON', 'og forvaringsanstalt': 'and detention centre', 'AVDELING A': 'UNIT A',
+    'høysikkerhet': 'high security', 'BIOLABORATORIUM': 'BIOLOGY LAB', 'Bunnfauna': 'Benthos',
+    'AVTREKK': 'FUME HOOD', 'UTDANNING ↓': 'EDUCATION ↓', 'SANDVIKA VIDEREGÅENDE SKOLE': 'SANDVIKA UPPER SECONDARY',
+    'print("hei")': 'print("hi")', 'Informatikk · Trondheim': 'Informatics · Trondheim',
+    'Din bedrift? →': 'Your company? →', 'Takk!': 'Thanks!', 'LÅST': 'LOCKED',
+  };
+  const labTexts = [...lab.querySelectorAll('text')].filter(t => !t.id).map(t => [t, t.textContent]);
+  function applyLang(l) {
+    const en = l === 'en';
+    labTexts.forEach(([t, no]) => { t.textContent = en ? (LABEL_EN[no] ?? no) : no; });
+    CODE = en ? CODE_EN : CODE_NO;
+    CODE_LEN = CODE.reduce((a, s) => a + s.length, 0);
+    el.code0 && CODE.forEach((_, i) => { el['code' + i].textContent = ''; });
+  }
+  applyLang(window.LANG);
+  addEventListener('langchange', e => applyLang(e.detail));
 
   /* ------------------------------------------------------------------ */
   /*  Størrelse                                                          */
