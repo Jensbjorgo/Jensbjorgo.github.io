@@ -1196,14 +1196,14 @@
     if (id === 'contact') { $('contact').scrollIntoView({ behavior: 'smooth' }); return; }
     scrollTo({ top: id === 'intro' ? 0 : unitsForX(JUMP_X[id]), behavior: 'smooth' });
   }));
-  /* HINT-videoen spilles bare når den er synlig (og ikke hvis brukeren har bedt om mindre bevegelse) */
-  const vid = $('hintVideo');
-  if (vid && 'IntersectionObserver' in window) {
+  /* prosjektvideoene spilles bare når de er synlige (og ikke hvis brukeren har bedt om mindre bevegelse) */
+  if ('IntersectionObserver' in window) {
     const still = matchMedia('(prefers-reduced-motion: reduce)');
-    new IntersectionObserver(([en]) => {
-      if (en.isIntersecting && !still.matches) vid.play().catch(() => {});
-      else vid.pause();
-    }, { threshold: .35 }).observe(vid);
+    const io = new IntersectionObserver(list => list.forEach(en => {
+      if (en.isIntersecting && !still.matches) en.target.play().catch(() => {});
+      else en.target.pause();
+    }), { threshold: .35 });
+    document.querySelectorAll('.p-media video').forEach(v => io.observe(v));
   }
   $('again').addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
 })();

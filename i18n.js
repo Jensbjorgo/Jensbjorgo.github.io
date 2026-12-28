@@ -63,6 +63,15 @@
     'p.tutor': 'A teaching skill for Claude with simple explanations, illustrations, animations and quizzes, in Norwegian and English.',
     'p.hint': 'Daily guessing quiz: five riddles with four hints each, and a new set every day. The fewer hints you need, the more points you get. Afterwards you see how everyone else did. There is also a multiplayer mode where one player gives hints and the rest guess.',
     'p.hintgo': 'Try HINT →',
+    'p.dh': 'A tool that makes it easier to pick, adjust or create a design for an idea. Browse a 3D wheel of design directions, open one and change colours, fonts, text and layout right on the page, or build a new page from ready-made sections. The result downloads as a standalone HTML file.',
+    'p.dhgo': 'Try Designhub →',
+    'p.dhgh': 'View the code on GitHub →',
+    's.lang': 'Programming languages',
+    's.ai': 'AI and prompting',
+    's.ailist': `
+          <li>Prompting</li><li>AI-assisted development</li><li>Claude Code</li><li>Building Claude skills</li>
+        `,
+    's.tools': 'Tools and platforms',
     'p.cvname': 'Interactive CV',
     'p.cv': 'This website. A pixel character walks through my jobs and education as you scroll. The world is drawn as SVG in code and turned into pixel art on a canvas, at 60 frames per second.',
     'p.cvgo': 'View the code on GitHub →',

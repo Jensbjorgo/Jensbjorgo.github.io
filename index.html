@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Pixelify+Sans:wght@400;600;700&family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -116,17 +116,31 @@
 
     <h3 data-i18n="c.projects">Prosjekter</h3>
     <div class="projects">
-      <a class="project featured" href="https://hint-kgmv.onrender.com" target="_blank" rel="noopener">
-        <span class="p-media">
-          <video id="hintVideo" src="media/hint.mp4" poster="media/hint-poster.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-label="Kort video som viser HINT"></video>
-        </span>
+      <div class="project featured">
+        <a class="p-media" href="https://hint-kgmv.onrender.com" target="_blank" rel="noopener" aria-label="Åpne HINT">
+          <video src="media/hint.mp4" poster="media/hint-poster.jpg" muted loop playsinline preload="none" width="1280" height="720"></video>
+        </a>
         <span class="p-body">
           <span class="p-head"><b>HINT</b><span class="p-year">2026</span></span>
           <span class="p-stack">JavaScript · HTML/CSS · Render</span>
           <span data-i18n="p.hint">Daglig gjettequiz: fem gåter med fire hint hver, og en ny rekke hver dag. Jo færre hint du trenger, jo flere poeng får du. Etterpå ser du hvordan det gikk for alle andre. Det finnes også en flerspillermodus der én gir hint og resten gjetter.</span>
-          <span class="p-go" data-i18n="p.hintgo">Prøv HINT →</span>
+          <span class="p-links"><a class="p-go" href="https://hint-kgmv.onrender.com" target="_blank" rel="noopener" data-i18n="p.hintgo">Prøv HINT →</a></span>
         </span>
-      </a>
+      </div>
+      <div class="project featured flip">
+        <a class="p-media" href="https://jensbjorgo.github.io/designhub/" target="_blank" rel="noopener" aria-label="Åpne Designhub">
+          <video src="media/designhub.mp4" poster="media/designhub-poster.jpg" muted loop playsinline preload="none" width="1280" height="720"></video>
+        </a>
+        <span class="p-body">
+          <span class="p-head"><b>Designhub</b><span class="p-year">2026</span></span>
+          <span class="p-stack">JavaScript · HTML/CSS · GitHub Pages</span>
+          <span data-i18n="p.dh">Et verktøy som gjør det enklere å velge, endre eller lage et design for en idé. Bla i et 3D-hjul av designretninger, åpne en og endre farger, fonter, tekst og plassering rett på siden, eller bygg en ny side av ferdige seksjoner. Resultatet lastes ned som en selvstendig HTML-fil.</span>
+          <span class="p-links">
+            <a class="p-go" href="https://jensbjorgo.github.io/designhub/" target="_blank" rel="noopener" data-i18n="p.dhgo">Prøv Designhub →</a>
+            <a class="p-go p-go2" href="https://github.com/Jensbjorgo/designhub" target="_blank" rel="noopener" data-i18n="p.dhgh">Se koden på GitHub →</a>
+          </span>
+        </span>
+      </div>
       <a class="project" href="https://github.com/Jensbjorgo/BeeWare" target="_blank" rel="noopener">
         <span class="p-head"><b>BeeWare</b><span class="p-year" data-i18n="p.now">2026 – nå</span></span>
         <span class="p-stack">Python · JavaScript · SQLite · Leaflet</span>
@@ -148,17 +162,33 @@
     </div>
 
     <h3 data-i18n="c.skills">Ferdigheter</h3>
-    <ul class="skills">
-      <li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>C++</li><li>HTML/CSS</li>
-      <li>Git/GitHub</li><li>Linux</li><li>Kali Linux</li><li>VirtualBox</li><li>SQLite</li>
-    </ul>
+    <div class="skill-groups">
+      <div>
+        <h4 data-i18n="s.lang">Programmeringsspråk</h4>
+        <ul class="skills">
+          <li>Python</li><li>JavaScript</li><li>Java</li><li>C++</li><li>SQL</li><li>HTML/CSS</li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="s.ai">KI og prompting</h4>
+        <ul class="skills" data-i18n="s.ailist">
+          <li>Prompting</li><li>KI-assistert utvikling</li><li>Claude Code</li><li>Lage Claude-skills</li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="s.tools">Verktøy og plattformer</h4>
+        <ul class="skills">
+          <li>Git/GitHub</li><li>GitHub Pages</li><li>Render</li><li>SQLite</li><li>Linux</li><li>Kali Linux</li><li>VirtualBox</li><li>Canvas/SVG</li>
+        </ul>
+      </div>
+    </div>
     <p class="lang" data-i18n="c.lang">Norsk (morsmål) · Engelsk (flytende) · Spansk (skolenivå)</p>
 
     <a class="again" href="#top" id="again" data-i18n="c.again">↑ Gå turen på nytt</a>
   </div>
 </main>
 
-<script src="i18n.js?v=4"></script>
-<script src="main.js?v=4"></script>
+<script src="i18n.js?v=5"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>
