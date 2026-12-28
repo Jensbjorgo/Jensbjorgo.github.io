@@ -69,7 +69,7 @@
     's.lang': 'Programming languages',
     's.ai': 'AI and prompting',
     's.ailist': `
-          <li>Prompting</li><li>AI-assisted development</li><li>Claude Code</li><li>Building Claude skills</li>
+          <li>Prompting</li><li>AI-assisted development</li><li>Building Claude skills</li>
         `,
     's.tools': 'Tools and platforms',
     'p.cvname': 'Interactive CV',

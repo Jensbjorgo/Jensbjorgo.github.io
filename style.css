@@ -218,11 +218,10 @@ body {
 #char.o-ntnu .a-hood,
 #char.o-ntnu .a-ntnu { display: inline; }
 
-/* ---------- kontakt: ren og enkel, nattblå med grønt skjær ---------- */
+/* ---------- kontakt: ren og enkel, nattblå ---------- */
 .contact {
   position: relative; z-index: 10;
   background:
-    radial-gradient(900px 520px at 8% 0%, rgba(14, 50, 26, .95), transparent 70%),
     radial-gradient(700px 500px at 100% 40%, rgba(79, 172, 255, .07), transparent 70%),
     var(--c-bg);
   color: var(--c-text);
