@@ -67,10 +67,9 @@
     'p.dhgo': 'Try Designhub →',
     'p.dhgh': 'View the code on GitHub →',
     's.lang': 'Programming languages',
-    's.ai': 'AI and prompting',
-    's.ailist': `
-          <li>Prompting</li><li>AI-assisted development</li><li>Building Claude skills</li>
-        `,
+    's.prompt': 'Prompting',
+    's.aidev': 'AI-assisted development',
+    's.skills': 'Building Claude skills',
     's.tools': 'Tools and platforms',
     'p.cvname': 'Interactive CV',
     'p.cv': 'This website. A pixel character walks through my jobs and education as you scroll. The world is drawn as SVG in code and turned into pixel art on a canvas, at 60 frames per second.',

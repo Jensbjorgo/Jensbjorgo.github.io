@@ -222,7 +222,6 @@ body {
 .contact {
   position: relative; z-index: 10;
   background:
-    radial-gradient(700px 500px at 100% 40%, rgba(79, 172, 255, .07), transparent 70%),
     var(--c-bg);
   color: var(--c-text);
   padding: clamp(70px, 12vh, 120px) 20px 90px;
@@ -271,7 +270,7 @@ a.link-card:hover, a.project:hover { transform: translateY(-3px); }
 .p-media {
   display: block;
   border-radius: 8px; overflow: hidden;
-  background: var(--c-green);
+  background: var(--c-card);
   aspect-ratio: 16 / 9;
   outline: 1px solid var(--c-line);
 }
@@ -296,7 +295,6 @@ a.p-go:hover { text-decoration: underline; text-underline-offset: 3px; }
   border-radius: 999px;
   font-size: 14.5px;
 }
-.skill-groups > div:nth-child(2) .skills li { background: var(--c-green); border-color: rgba(88, 255, 210, .28); }
 .lang { color: var(--c-muted); margin-top: 26px; font-size: 15px; }
 .again { display: inline-block; margin-top: 54px; font-weight: 600; color: var(--c-accent); }
 
